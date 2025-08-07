@@ -1,0 +1,5 @@
+A data engineer builds and maintains systems for collecting, storing, and processing large data sets.
+They develop robust data pipelines and databases to ensure smooth data flow.
+Data engineers use tools like SQL, Python, and big data frameworks.
+Their work supports data scientists and analysts by providing reliable, high-quality data.
+They are essential for enabling data-driven decisions in organizations.
